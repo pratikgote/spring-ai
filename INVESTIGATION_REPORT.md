@@ -81,6 +81,24 @@ Based on the investigation, here are the identified gaps:
 
 ---
 
-## 6. Appendix: Google Gemini Quick Start
+## 6. Agentic Capabilities and Future Plans
+
+### Agentic Loops (ReAct)
+Spring AI does not provide a single `Agent` class but achieves agentic behavior through the **Advisor** pattern, specifically via the `ToolCallAdvisor`.
+*   **Recursive Loops:** When an LLM requests a tool call, the `ToolCallAdvisor` executes the tool and recursively calls the LLM with the result.
+*   **ReAct Implementation:** You can implement Reason + Act by providing a system prompt for reasoning and using the `ToolCallAdvisor` for the "Act" loop.
+
+### Philosophy: Workflows over Agents
+Following Anthropic's "Building Effective Agents" research, Spring AI prioritizes **predictable workflows** (Chains, Parallelization, Routing, Orchestrator-Workers, Evaluator-Optimizer) over fully autonomous agents.
+
+### Future Roadmap
+The project documentation identifies several "Future Work" areas:
+*   **Pattern Composition:** Easier ways to combine these foundational patterns.
+*   **Advanced Agent Memory:** Better context window management for long-running agentic tasks.
+*   **MCP Integration:** Using the Model Context Protocol for seamless tool sharing.
+
+---
+
+## 7. Appendix: Google Gemini Quick Start
 
 For a complete code example on how to connect to Google Gemini using API keys, refer to [GEMINI_GETTING_STARTED.md](./GEMINI_GETTING_STARTED.md).
