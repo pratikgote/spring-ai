@@ -78,3 +78,9 @@ Based on the investigation, here are the identified gaps:
 2.  **Implement Pending TODOs in Vector Stores:** E.g., Add HAMMING distance support to `OracleVectorStore`.
 3.  **Enhance Model Options:** Improve API structure for `OpenAiSdkChatOptions`.
 4.  **Add Evaluators:** Contribute new strategies to the `Evaluator` API.
+
+---
+
+## 6. Appendix: Google Gemini Quick Start
+
+For a complete code example on how to connect to Google Gemini using API keys, refer to [GEMINI_GETTING_STARTED.md](./GEMINI_GETTING_STARTED.md).
